@@ -1,4 +1,8 @@
-opencv-python
 numpy
+opencv-python
+Pillow
+scikit-image
+scipy
+PyWavelets
 matplotlib
 ipywidgets
